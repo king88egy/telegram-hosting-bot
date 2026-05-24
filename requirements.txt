@@ -1,0 +1,10 @@
+pyTelegramBotAPI
+requests
+psutil
+nltk
+chardet
+google-generativeai
+beautifulsoup4
+deep-translator
+sympy
+segno
