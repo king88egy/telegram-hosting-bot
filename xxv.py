@@ -94,13 +94,8 @@ if not os.path.exists(uploaded_files_dir):
 
 
 def check_subscription(user_id):
-    try:
-        # تحقق مما إذا كان المستخدم مشتركًا في القناة
-        member_status = bot.get_chat_member(ADMIN_CHANNEL, user_id).status
-        return member_status in ['member', 'administrator', 'creator']
-    except Exception as e:
-        logging.error(f"Error checking subscription: {e}")
-        return False
+    # تم تعطيل التحقق من الاشتراك الإجباري بناءً على طلب المطور
+    return True
 
 
 ##################### بدايه حظر اشاء معينه وحمايه ########################
